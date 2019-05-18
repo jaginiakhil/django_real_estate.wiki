@@ -4,13 +4,14 @@ Jay  ![Jay - ](https://github.com/jaginiakhil/django_real_estate/blob/master/med
 
 Isaac  ![Isaac -](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Isaac.jpg)
 Dhamini  ![Dhamini -](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Aditi.jpg)
+
 Tejas  ![Tejas](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Tejas.jpg)
 ## **Team**
-* Akhil Kumar Jagini : aj48389n@pace.edu
-* Jay Koli           : jk56033n@pace.edu
-* Isaac Christi      : ic99027n@pace.edu
-* Dhamini Muniraju   : dm55110n@pace.edu
-* Tejas A Patil      : tp15880n@pace.edu
+* Akhil Kumar Jagini : aj48389n@pace.edu (Backend developer and Tester)
+* Jay Koli           : jk56033n@pace.edu (Frontend developer)
+* Isaac Christi      : ic99027n@pace.edu (Product owner)
+* Dhamini Muniraju   : dm55110n@pace.edu (Frontend developer)
+* Tejas A Patil      : tp15880n@pace.edu (Database admin)
 
 ## App Description
 Our web application provides the client with services such as buying  and selling  properties. It allows the user to search for any property according to his criteria of requirement.
