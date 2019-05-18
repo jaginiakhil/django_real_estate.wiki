@@ -1,18 +1,25 @@
 ## **Pictures**
-![Akhil-](https://drive.google.com/open?id=1to4zMM6tV5w0AHBmmEIopGJELNXPU9ym)
-![Jay - ](https://drive.google.com/open?id=1O0zs9eIH3YXMIhRRHThus65M8qY2k9ud)
-![Isaac -](https://drive.google.com/open?id=1pqQXc6CTZYgguF43B0wfihCuUpi5nIAT)
-![Dhamini -](https://drive.google.com/open?id=1Tk6znaMHCxRx4YTCYSMowhQ1J9Ps67R9)
-![Tejas](https://drive.google.com/open?id=1RXGHO-g3LCEn5AFmfBspn0iVvKGu0V4P)
+Akhil  ![Akhil-](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Akhil.png)
+Jay  ![Jay - ](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Jay.jpg)
+
+Isaac  ![Isaac -](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Isaac.jpg)
+Dhamini  ![Dhamini -](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Aditi.jpg)
+Tejas  ![Tejas](https://github.com/jaginiakhil/django_real_estate/blob/master/media/photos/2019/04/15/Tejas.jpg)
 ## **Team**
 * Akhil Kumar Jagini : aj48389n@pace.edu
-* Jay Koli : jk56033n@pace.edu
-* Isaac Christi : ic99027n@pace.edu
-* Dhamini Muniraju : dm55110n@pace.edu
-* Tejas A Patil : tp15880n@pace.edu
+* Jay Koli           : jk56033n@pace.edu
+* Isaac Christi      : ic99027n@pace.edu
+* Dhamini Muniraju   : dm55110n@pace.edu
+* Tejas A Patil      : tp15880n@pace.edu
 
 ## App Description
 Our web application provides the client with services such as buying  and selling  properties. It allows the user to search for any property according to his criteria of requirement.
+
+## MVP
+* Browse through property listings
+* Search properties and filter them based on location, amenities, number of bedrooms, price
+* Enquiry about Property directly to realtor
+* Register and Login which will let user keep track of their previous enquiries
 
 ## Presentation
 [PowerPoint Presentation](https://drive.google.com/open?id=13HW0PVl_0H1jSK-0MfYOBRupZjrWiAGR)
